@@ -17,6 +17,7 @@ struct ContentView: View {
             Button("Show Model") {
                 isPresented = true
             }
+            .foregroundColor(.red)
             .sheet(isPresented: $isPresented) {
                 ModelSwiftUIView()
             }
