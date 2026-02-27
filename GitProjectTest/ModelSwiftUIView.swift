@@ -9,7 +9,7 @@ import SwiftUI
 
 struct ModelSwiftUIView: View {
     var body: some View {
-        Text("This is the model view")
+        Text("This is the model view!")
     }
 }
 
