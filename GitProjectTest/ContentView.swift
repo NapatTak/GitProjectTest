@@ -18,8 +18,9 @@ struct ContentView: View {
                 isPresented = true
             }
             .sheet(isPresented: $isPresented) {
-                Text("This is the model screen")
+                ModelSwiftUIView()
             }
+            .navigationBarTitle("Xcode and Git")
         }
     }
 }
