@@ -12,11 +12,14 @@ struct ContentView: View {
     var body: some View {
         
         NavigationView {
-            NavigationLink(destination: ModelSwiftUIView()) {
-                Text("Go Next")
+            VStack {
+                Text("This is the Content View")
+                NavigationLink(destination: ModelSwiftUIView()) {
+                    Text("Go Next")
+                }
+                .foregroundColor(.purple)
+                .navigationBarTitle("Xcode and Git")
             }
-            .foregroundColor(.red)
-            .navigationBarTitle("Xcode and Git")
         }
     }
 }
