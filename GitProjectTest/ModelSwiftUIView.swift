@@ -8,8 +8,12 @@
 import SwiftUI
 
 struct ModelSwiftUIView: View {
+    
     var body: some View {
-        Text("This is the model view!")
+        VStack {
+            Text("This is the Second View!")
+        }
+        .navigationBarTitle("Second View", displayMode: .inline)
     }
 }
 

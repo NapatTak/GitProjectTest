@@ -9,17 +9,11 @@ import SwiftUI
 
 struct ContentView: View {
     
-    @State private var isPresented = false
-    
     var body: some View {
         
         NavigationView {
-            Button("Show Model") {
-                isPresented = true
-            }
-            .foregroundColor(.red)
-            .sheet(isPresented: $isPresented) {
-                ModelSwiftUIView()
+            NavigationLink(destination: ModelSwiftUIView()) {
+                Text("Go Next")
             }
             .navigationBarTitle("Xcode and Git")
         }
