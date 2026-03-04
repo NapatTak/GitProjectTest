@@ -15,6 +15,7 @@ struct ContentView: View {
             NavigationLink(destination: ModelSwiftUIView()) {
                 Text("Go Next")
             }
+            .foregroundColor(.red)
             .navigationBarTitle("Xcode and Git")
         }
     }
